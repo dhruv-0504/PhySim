@@ -1,0 +1,12 @@
+{
+    "python.interpreter.path": "~/miniconda3/envs/physimài-backend/bin/python",
+    "python.linting.enabled": true,
+    "python.linting.flake8Enabled": true,
+    "python.formatting.provider": "black",
+    "python.testing.pytestEnabled": true,
+    "files.associations": { 
+        "*.py": "python"
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": []
+}
